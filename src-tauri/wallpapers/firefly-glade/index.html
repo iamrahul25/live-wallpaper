@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Firefly Glade</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#000}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+</style></head>
+<body><canvas id="c"></canvas>
+<!--
+  Firefly Glade: the edge of a forest at night, on true black (AMOLED). Fireflies drift and pulse,
+  and they fall into step with each other in waves. Glowing mushrooms, ferns and dandelions sway, and
+  bokeh and spores float past. Everything is lit only by the fireflies. Raw WebGL2, no libraries.
+  See README.md in this folder for the module map, the render passes and the settings contract.
+
+  Plain (classic) scripts sharing one global scope, so the page also runs from file://.
+  ORDER MATTERS: each file may use what the files above it define.
+
+  Options: ?fps=30 ?fireflies=0..250 ?palette=0..4 ?sync=0..100 ?sky=0..100 ?wind=0..100
+           ?trails=0 ?bokeh=0 ?mist=0 ?moon=0 ?events=0 ?clicks=0 ?seed=n ?t=seconds ?still ?debug
+-->
+<script src="js/config.js"></script>
+<script src="js/world.js"></script>
+<script src="js/scenery.js"></script>
+<script src="js/flies.js"></script>
+<script src="js/ambient.js"></script>
+<script src="js/gl.js"></script>
+<script src="js/loop.js"></script>
+<script src="js/host.js"></script>
+<script src="js/main.js"></script>
+</body></html>

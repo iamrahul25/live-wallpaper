@@ -1,0 +1,78 @@
+{
+  "fireflies": {
+    "type": "slider",
+    "value": 130,
+    "text": "Fireflies",
+    "min": 0,
+    "max": 250,
+    "step": 1
+  },
+  "palette": {
+    "type": "dropdown",
+    "value": 0,
+    "text": "Firefly colours",
+    "items": ["Magical mix", "Classic gold", "Moonlit cyan", "Twilight violet", "Ember"]
+  },
+  "sync": {
+    "type": "slider",
+    "value": 55,
+    "text": "Flash synchronization",
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "trails": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Light trails"
+  },
+  "bokeh": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Floating bokeh"
+  },
+  "mist": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Glowing mist"
+  },
+  "moon": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Crescent moon"
+  },
+  "sky": {
+    "type": "slider",
+    "value": 45,
+    "text": "Stars and sky glow (0 = pure black)",
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "wind": {
+    "type": "slider",
+    "value": 35,
+    "text": "Breeze",
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "events": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Shooting stars and great sync waves"
+  },
+  "clicks": {
+    "type": "checkbox",
+    "value": true,
+    "text": "React to desktop clicks"
+  },
+  "fps": {
+    "type": "slider",
+    "value": 30,
+    "text": "Frame rate cap",
+    "min": 15,
+    "max": 60,
+    "step": 1
+  }
+}
